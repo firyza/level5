@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+void yoxla(int a) {
+  if (a % 2 != 0)
+    cout << "tekdir: " << endl;
+    else
+    cout << "cutdur: " << endl;
+}
+
+int main() {
+    int a;
+    cout << "ededi daxil edin: ";
+    cin >> a;
+
+    yoxla(a);
+
+    return 0;
+}

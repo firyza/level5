@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+void cevir(int r) {
+    cout << "sahe: " << 3 * r * r << endl;
+    cout << "cevre: " << 2 * 3 * r << endl;
+}
+
+int main() {
+    int r;
+    cout << "radiusu daxil edin: ";
+    cin >> r;
+
+    cevir(r);
+
+    return 0;
+}

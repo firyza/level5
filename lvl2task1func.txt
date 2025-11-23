@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+void yoxla(int a, int b) {
+  if (a > b)
+    cout << "a boyuk ededdir " << endl;
+    else 
+    cout << "b boyuk ededdir " << endl;
+}
+
+int main() {
+    int a, b;
+    cout << "ededleri daxil edin: ";
+    cin >> a >> b;
+
+    yoxla(a, b);
+
+    return 0;
+}

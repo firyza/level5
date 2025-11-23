@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+void cixar() {
+    for (int i = 1; i <= 10; i++) {
+        cout << i << " ";
+    }
+    cout << endl;
+}
+
+int main() {
+    cixar();  
+    return 0;
+}

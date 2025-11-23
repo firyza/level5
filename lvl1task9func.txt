@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+int saat(int a) {
+    return a / 3600;
+}
+
+int degige(int a) {
+    return a / 60;
+}
+
+int main() {
+    int a;
+    cout << "Saniyeni daxil edin: ";
+    cin >> a;
+
+    cout << "Saat: " << saat(a) << endl;
+    cout << "Degige: " << degige(a) << endl;
+
+    return 0;
+}

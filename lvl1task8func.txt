@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+int sahe(int a) {
+    return a * a;
+}
+
+int perimetr(int a) {
+    return 4 * a;
+}
+
+int main() {
+    int a;
+    cout << "Kvadratin terefini daxil edin: ";
+    cin >> a;
+
+    cout << "Sahe: " << sahe(a) << endl;
+    cout << "Perimetr: " << perimetr(a) << endl;
+
+    return 0;
+}

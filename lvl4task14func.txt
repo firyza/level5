@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+
+void yoxla(int eded) {
+    int ters = 0;
+    int n = abs(eded);
+
+    while (n != 0) {
+        ters = ters * 10 + n % 10;
+        n /= 10;
+    }
+
+    if (eded < 0) ters = -ters;
+
+    cout << "ededin tersi " << ters << endl;
+
+    if (eded == ters)
+        cout << "eded palindromdur" << endl;
+    else
+        cout << "palindrom deyil" << endl;
+}
+
+int main() {
+    int n;
+    cout << "Ededi daxil edin: ";
+    cin >> n;
+
+    yoxla(n);
+
+    return 0;
+}

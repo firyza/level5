@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+void yoxla(int a) {
+  if (a > 0)
+    cout << "musbet " << endl;
+    else if (a < 0)
+    cout << "menfi " << endl;
+    else 
+    cout << "sifir " << endl;
+}
+
+int main() {
+    int a;
+    cout << "ededi daxil edin: ";
+    cin >> a;
+
+    yoxla(a);
+
+    return 0;
+}

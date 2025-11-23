@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+void hesabla(int eded) {
+    int say = 0;
+    int n = abs(eded);
+
+    if (n == 0) say = 1;
+
+    while (n != 0) {
+        n /= 10;
+        say++;
+    }
+
+    cout << "Ededin reqemlerinin sayi: " << say << endl;
+}
+
+int main() {
+    int n;
+    cout << "Ededi daxil edin: ";
+    cin >> n;
+
+    hesabla(n);
+
+    return 0;
+}

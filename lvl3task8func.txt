@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+void cevir(int a) {
+    int ters = 0;
+    while (a != 0) {
+        ters = ters * 10 + a % 10;
+        a /= 10;
+    }
+    cout << "Ededin tersi: " << ters << endl;
+}
+
+int main() {
+    int a;
+    cout << "Ededi daxil edin: ";
+    cin >> a;
+
+    cevir(a);
+
+    return 0;
+}
